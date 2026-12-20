@@ -1,2 +1,3 @@
-# qatar-vodafone-qatar
-Vodafone Qatar Recharge: All Guides, Codes and Top-Up Pages
+# Vodafone Qatar Recharge: All Guides, Codes and Top-Up Pages
+
+Independent guides: https://LeminGrass23.github.io/qatar-vodafone-qatar/
